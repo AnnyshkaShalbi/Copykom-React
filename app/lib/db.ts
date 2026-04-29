@@ -7,9 +7,8 @@ if (typeof window !== 'undefined') {
 }
 
 const sql = postgres(process.env.DATABASE_URL!, {
-  ssl: 'require',
   transform: {
-    undefined: null, // Преобразует undefined в NULL в SQL
+    undefined: null,
   },
 });
 
